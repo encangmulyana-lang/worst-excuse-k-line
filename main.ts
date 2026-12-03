@@ -1,6 +1,8 @@
 // The Worst Excuse for Replying k to a Three-Paragraph Message — make.fun one-liner entry.
 // Writes a single excuse for replying "k" to a three-paragraph message.
 // Gate check: 149 chars, 23 words — inside the 1–280 char cap, single line, not whitespace-only.
+// Deterministic by design: the same LINE is written verbatim on every run — no randomness,
+// no timestamps, no trailing newline — so the output is byte-identical across runs.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
